@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Kaggle / large data files
+data/
+*.csv
+*.zip
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output files
+submission.csv
